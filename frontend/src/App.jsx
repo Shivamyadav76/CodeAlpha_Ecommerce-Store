@@ -1,8 +1,8 @@
 import { useEffect, useState } from "react";
 import axios from "axios";
 import "./App.css";
-
-const API = "http://localhost:5000/api";
+const API =
+  import.meta.env.VITE_API_URL || "https://codealpha-ecommerce-store-1zio.onrender.com/api";
 
 const CATEGORY_ICONS = {
   All: "🛍️",
